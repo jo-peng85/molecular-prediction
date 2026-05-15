@@ -1,0 +1,32 @@
+# Virtual environment
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Model checkpoints (large binary files — optionally track with Git LFS instead)
+outputs/checkpoints/
+
+# Plots (generated artifacts — reproducible by running evaluate.py)
+outputs/plots/
+
+# Data (re-downloadable; keep out of repo to avoid large file issues)
+data/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

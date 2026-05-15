@@ -1,0 +1,10 @@
+torch==2.12.0+cpu
+torch_geometric
+rdkit
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+tqdm
+jupyter
